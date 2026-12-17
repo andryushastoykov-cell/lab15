@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Лаба 15: Визуализация данных с Matplotlib
 
 Автор: ФИО, группа ______
@@ -8,3 +9,6 @@
 ## Как запустить
 pip install -r requirements.txt
 python main.py   # на Ubuntu: python3 main.py
+=======
+# lab15
+>>>>>>> ec8b6459e2f09267a1817913f1faa36f25999bdd
